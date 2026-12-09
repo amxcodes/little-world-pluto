@@ -112,7 +112,7 @@ windows-sys = { version = "0.61.2", features = [
     "Win32_UI_Shell",
     "Win32_UI_WindowsAndMessaging",
 ] }
-windows = { version = "0.62.2", optional = true, features = [
+windows = { version = "0.101.0", optional = true, features = [
     "Foundation",
     "Globalization",
     "Graphics_Capture",
